@@ -3,1491 +3,814 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>3Di SHOWDOWN — 3x3 Program Playbook</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+<title>3v3 Academy Playbook — 3Di Athletics · Frisco, TX</title>
+<meta name="description" content="3Di Athletics 3v3 Academy Playbook. Coordination → Ball Handling → CLA/Small-Sided Games → S&C. Built for Frisco, TX." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
   :root {
-    --black: #0A0A0A;
-    --ink: #111111;
-    --card: #1A1A1A;
-    --concrete: #2A2A2A;
-    --line: #333333;
-    --white: #F8F8F8;
-    --muted: #9A9A9A;
-    --red: #E63946;
-    --red-dim: #B12C36;
-    --gold: #F4B400;
-    --green: #4ADE80;
+    --accent: #C15224;
+    --accent-deep: #8D3A18;
+    --accent-soft: rgba(193, 82, 36, 0.10);
+    --accent-line: rgba(193, 82, 36, 0.22);
+    --cream: #FEF7F4;
+    --cream-deep: #F4E8E1;
+    --ink: #1A1410;
+    --ink-soft: #4A3F37;
+    --muted: #7A6A5E;
+    --dark: #1A1410;
+    --dark-soft: #2A201A;
+    --good: #2E7D4F;
+    --warn: #B85C00;
+    --maxw: 1200px;
   }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+  * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body {
-    background: var(--black);
-    color: var(--white);
-    font-family: 'Inter', system-ui, sans-serif;
-    font-size: 16px;
-    line-height: 1.6;
+    margin: 0;
+    font-family: 'Inter Tight', 'Inter', system-ui, -apple-system, Segoe UI, sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.55;
     -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
   }
-  .container { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
+  h1, h2, h3, h4, .display {
+    font-family: 'Poppins', 'Inter Tight', sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+    color: var(--ink);
+  }
+  h2 { font-size: clamp(28px, 4vw, 44px); margin: 0 0 8px; }
+  h3 { font-size: clamp(20px, 2.5vw, 26px); margin: 0 0 6px; font-weight: 700; letter-spacing: -0.015em; }
+  h4 { font-size: 16px; margin: 0 0 4px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
+  p { margin: 0 0 12px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 120ms ease; }
+  a:hover { border-bottom-color: var(--accent); }
+  code, kbd { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; background: var(--accent-soft); color: var(--accent-deep); padding: 1px 6px; border-radius: 4px; }
+  ul { padding-left: 20px; margin: 0 0 12px; }
+  li { margin-bottom: 6px; }
 
-  /* Display type */
-  .display {
-    font-family: 'Anton', 'Impact', sans-serif;
-    text-transform: uppercase;
-    letter-spacing: 0.01em;
-    line-height: 0.95;
+  /* Top bar */
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(254, 247, 244, 0.92);
+    backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid var(--accent-line);
   }
-
-  /* Top nav */
-  nav.topnav {
-    position: sticky;
-    top: 0;
-    background: rgba(10,10,10,0.92);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--line);
-    z-index: 100;
-    padding: 14px 0;
+  .topbar-inner {
+    max-width: var(--maxw); margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 24px;
   }
-  nav.topnav .container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-  }
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    font-family: 'Anton', sans-serif;
-    text-transform: uppercase;
-    font-size: 20px;
-    letter-spacing: 0.04em;
-  }
-  .brand-mark {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 32px; height: 32px;
-    background: var(--red);
-    color: var(--white);
-    border-radius: 4px;
-    font-weight: 700;
-    font-size: 14px;
-  }
-  .nav-links {
-    display: flex;
-    gap: 18px;
-    flex-wrap: wrap;
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-  }
-  .nav-links a {
-    color: var(--muted);
-    text-decoration: none;
-    transition: color 0.2s;
-  }
-  .nav-links a:hover { color: var(--red); }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { height: 28px; width: auto; display: block; }
+  .brand-label { font-family: 'Poppins', sans-serif; font-weight: 800; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink); }
+  .brand-label span { color: var(--accent); }
+  nav.nav-links { display: flex; gap: 24px; font-size: 13px; font-weight: 600; }
+  nav.nav-links a { color: var(--ink-soft); border-bottom: none; }
+  nav.nav-links a:hover { color: var(--accent); }
+  @media (max-width: 760px) { nav.nav-links { display: none; } }
 
   /* Hero */
   .hero {
-    padding: 100px 0 80px;
-    border-bottom: 1px solid var(--line);
-    background:
-      radial-gradient(ellipse at 20% 0%, rgba(230,57,70,0.18), transparent 50%),
-      radial-gradient(ellipse at 100% 100%, rgba(244,180,0,0.08), transparent 40%);
+    background: var(--dark);
+    color: var(--cream);
     position: relative;
     overflow: hidden;
+    padding: 80px 24px 100px;
   }
-  .hero::after {
-    content: '';
-    position: absolute;
-    top: 0; right: -100px;
-    width: 600px; height: 600px;
-    background: repeating-linear-gradient(
-      45deg,
-      transparent,
-      transparent 14px,
-      rgba(248,248,248,0.02) 14px,
-      rgba(248,248,248,0.02) 15px
-    );
-    pointer-events: none;
+  .hero::before {
+    content: ""; position: absolute; inset: 0;
+    background:
+      radial-gradient(900px 500px at 90% 10%, rgba(193,82,36,0.18), transparent 60%),
+      radial-gradient(700px 400px at 10% 90%, rgba(193,82,36,0.08), transparent 60%);
   }
-  .hero-eyebrow {
-    display: inline-block;
-    background: var(--red);
-    color: var(--white);
-    padding: 6px 14px;
-    font-size: 12px;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    font-weight: 700;
-    margin-bottom: 24px;
+  .hero-inner { position: relative; max-width: var(--maxw); margin: 0 auto; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: 'Poppins', sans-serif; font-weight: 700;
+    font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--accent);
+    padding: 8px 14px; border: 1px solid var(--accent); border-radius: 999px;
+    margin-bottom: 28px;
   }
-  .hero h1 {
-    font-size: clamp(72px, 14vw, 200px);
-    margin-bottom: 24px;
-    color: var(--white);
+  .eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(193,82,36,0.20); }
+  h1.hero-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900;
+    font-size: clamp(48px, 8vw, 104px);
+    line-height: 0.92;
+    letter-spacing: -0.035em;
+    margin: 0;
+    color: var(--cream);
   }
-  .hero h1 .accent { color: var(--red); }
-  .hero .subtitle {
-    font-size: clamp(20px, 2.4vw, 28px);
-    color: var(--muted);
-    max-width: 720px;
-    line-height: 1.4;
-    margin-bottom: 40px;
+  h1.hero-title em { color: var(--accent); font-style: normal; }
+  .hero-sub {
+    margin-top: 24px;
+    font-size: clamp(16px, 1.6vw, 19px);
+    max-width: 640px;
+    color: rgba(254,247,244,0.78);
   }
-  .hero .meta {
-    display: flex;
-    gap: 32px;
-    flex-wrap: wrap;
+  .hero-meta {
+    margin-top: 40px;
+    display: flex; flex-wrap: wrap; gap: 28px;
     font-size: 13px;
-    color: var(--muted);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    border-top: 1px solid var(--line);
+    color: rgba(254,247,244,0.6);
+    border-top: 1px solid rgba(254,247,244,0.12);
     padding-top: 24px;
   }
-  .hero .meta strong { color: var(--white); display: block; font-size: 18px; font-family: 'Anton', sans-serif; letter-spacing: 0.03em; margin-bottom: 4px; }
+  .hero-meta strong { color: var(--cream); font-weight: 600; }
 
-  /* Sections */
-  section.block {
-    padding: 80px 0;
-    border-bottom: 1px solid var(--line);
+  /* Section wrappers */
+  section { padding: 88px 24px; }
+  section.surface-dark { background: var(--dark); color: var(--cream); }
+  section.surface-dark h2, section.surface-dark h3 { color: var(--cream); }
+  section.surface-dark h4 { color: var(--accent); }
+  section.surface-dark p { color: rgba(254,247,244,0.78); }
+  .container { max-width: var(--maxw); margin: 0 auto; }
+  .section-head { margin-bottom: 48px; max-width: 720px; }
+  .section-head .kicker {
+    font-family: 'Poppins', sans-serif; font-weight: 700;
+    font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 14px;
   }
-  .section-num {
-    font-family: 'JetBrains Mono', monospace;
-    color: var(--red);
-    font-size: 14px;
-    letter-spacing: 0.1em;
-    margin-bottom: 12px;
-    display: block;
-  }
-  .section-title {
-    font-size: clamp(40px, 6vw, 72px);
-    margin-bottom: 16px;
-  }
-  .section-lede {
-    color: var(--muted);
-    font-size: 18px;
-    max-width: 720px;
-    margin-bottom: 48px;
-  }
+  .section-head p.lede { font-size: 18px; color: var(--ink-soft); margin: 0; }
+  section.surface-dark .section-head p.lede { color: rgba(254,247,244,0.7); }
 
-  /* Card grid */
-  .grid {
-    display: grid;
-    gap: 20px;
-  }
-  .grid-2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
-  .grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-  .grid-4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-
+  /* Cards */
   .card {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 8px;
+    background: var(--cream);
+    border: 1px solid var(--accent-line);
+    border-radius: 14px;
     padding: 28px;
-    transition: border-color 0.2s, transform 0.2s;
+    transition: transform 160ms ease, box-shadow 160ms ease;
   }
-  .card:hover { border-color: var(--red); transform: translateY(-2px); }
-  .card h3 {
-    font-family: 'Anton', sans-serif;
-    text-transform: uppercase;
-    font-size: 24px;
-    letter-spacing: 0.02em;
-    margin-bottom: 12px;
+  .card:hover { transform: translateY(-2px); box-shadow: 0 14px 40px rgba(26, 20, 16, 0.08); }
+  section.surface-dark .card {
+    background: var(--dark-soft);
+    border-color: rgba(193,82,36,0.28);
+    color: rgba(254,247,244,0.86);
   }
-  .card .tag {
-    display: inline-block;
-    background: var(--concrete);
-    color: var(--muted);
-    padding: 4px 10px;
-    font-size: 11px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    border-radius: 3px;
-    margin-bottom: 14px;
-  }
-  .card.gold { border-color: var(--gold); }
-  .card.gold h3 { color: var(--gold); }
-  .card.red h3 { color: var(--red); }
+  .grid { display: grid; gap: 20px; }
+  .grid.two { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .grid.three { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .grid.four { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 
-  /* Stat block */
-  .stats {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 1px;
-    background: var(--line);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    overflow: hidden;
-    margin-bottom: 48px;
-  }
-  .stat {
-    background: var(--card);
-    padding: 28px;
-  }
-  .stat-num {
-    font-family: 'Anton', sans-serif;
-    font-size: 56px;
-    line-height: 1;
-    color: var(--red);
-    margin-bottom: 8px;
-  }
-  .stat-label {
-    font-size: 12px;
-    color: var(--muted);
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-  }
+  /* Pillars (Priority Framework) */
+  .pillars { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 24px; }
+  .pillar { background: var(--cream); border: 1px solid var(--accent-line); border-radius: 14px; padding: 28px; position: relative; }
+  .pillar .num { font-family: 'Poppins', sans-serif; font-weight: 900; font-size: 56px; line-height: 1; color: var(--accent); opacity: 0.18; position: absolute; right: 18px; top: 8px; }
+  .pillar h3 { font-size: 18px; }
+  .pillar p { font-size: 14px; color: var(--ink-soft); margin: 4px 0 0; }
+  .pillar .arrow { color: var(--accent); font-weight: 700; }
 
-  /* Tables */
-  .table-wrap { overflow-x: auto; margin-bottom: 24px; }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    overflow: hidden;
-    font-size: 14px;
+  /* Constraint stack callout */
+  .callout {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-deep) 100%);
+    color: var(--cream);
+    border-radius: 18px;
+    padding: 40px;
+    margin-top: 32px;
   }
-  th, td {
-    text-align: left;
-    padding: 14px 18px;
-    border-bottom: 1px solid var(--line);
-    vertical-align: top;
-  }
-  th {
-    background: var(--concrete);
-    font-family: 'Anton', sans-serif;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    font-size: 13px;
-    color: var(--white);
-  }
-  tr:last-child td { border-bottom: none; }
-  tr:hover td { background: rgba(230,57,70,0.04); }
-  td strong { color: var(--white); }
-  td .pill {
-    display: inline-block;
-    background: var(--red);
-    color: white;
-    padding: 2px 8px;
-    border-radius: 3px;
-    font-size: 11px;
-    font-weight: 600;
-  }
-  td .pill.gold { background: var(--gold); color: var(--black); }
-  td .pill.green { background: var(--green); color: var(--black); }
+  .callout h3 { color: var(--cream); margin-bottom: 14px; }
+  .callout ol { padding-left: 0; list-style: none; counter-reset: stack; margin: 0; }
+  .callout ol li { counter-increment: stack; padding-left: 44px; position: relative; margin-bottom: 14px; font-size: 16px; line-height: 1.5; }
+  .callout ol li::before { content: counter(stack, decimal-leading-zero); position: absolute; left: 0; top: 0; font-family: 'Poppins', sans-serif; font-weight: 800; font-size: 22px; color: var(--cream); opacity: 0.55; }
+  .callout .rule { margin-top: 22px; padding-top: 22px; border-top: 1px solid rgba(254,247,244,0.25); font-style: italic; opacity: 0.92; }
 
-  /* Timeline */
-  .timeline {
-    position: relative;
-    padding-left: 32px;
-    border-left: 2px solid var(--line);
-  }
-  .timeline-item {
-    position: relative;
-    padding-bottom: 32px;
-  }
-  .timeline-item::before {
-    content: '';
-    position: absolute;
-    left: -41px;
-    top: 6px;
-    width: 18px;
-    height: 18px;
-    background: var(--red);
-    border-radius: 50%;
-    border: 4px solid var(--black);
-    box-shadow: 0 0 0 2px var(--red);
-  }
-  .timeline-day {
-    font-family: 'Anton', sans-serif;
-    font-size: 24px;
-    color: var(--red);
-    letter-spacing: 0.03em;
-    margin-bottom: 4px;
-    text-transform: uppercase;
-  }
-  .timeline-owner {
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    color: var(--muted);
-    margin-bottom: 8px;
-  }
-  .timeline-text { color: var(--white); font-size: 15px; }
+  /* Age band table */
+  .table-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid var(--accent-line); }
+  table { width: 100%; border-collapse: collapse; min-width: 600px; }
+  th, td { padding: 16px 18px; text-align: left; font-size: 14px; border-bottom: 1px solid var(--accent-line); }
+  th { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: var(--accent-soft); }
 
-  /* Two column */
-  .twocol {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-  }
-  @media (max-width: 800px) { .twocol { grid-template-columns: 1fr; } }
-
-  /* Color swatches */
-  .swatches {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 16px;
-    margin-bottom: 40px;
-  }
-  .swatch {
-    border-radius: 8px;
-    overflow: hidden;
-    border: 1px solid var(--line);
-  }
-  .swatch-color {
-    height: 120px;
-    display: flex;
-    align-items: flex-end;
-    padding: 16px;
-    font-family: 'Anton', sans-serif;
-    font-size: 24px;
-    text-transform: uppercase;
-  }
-  .swatch-meta {
-    background: var(--card);
-    padding: 14px 16px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 12px;
-    color: var(--muted);
-  }
-  .swatch-meta strong {
-    display: block;
-    color: var(--white);
-    font-family: 'Inter', sans-serif;
-    font-weight: 600;
-    margin-bottom: 4px;
-  }
-
-  /* Asset templates */
-  .assets {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-    gap: 16px;
-  }
-  .asset-frame {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 6px;
+  /* Session schedule */
+  .schedule {
+    background: var(--cream);
+    border: 1px solid var(--accent-line);
+    border-radius: 14px;
     overflow: hidden;
   }
-  .asset-preview {
-    aspect-ratio: 1 / 1;
-    background:
-      radial-gradient(circle at 30% 30%, rgba(230,57,70,0.4), transparent 60%),
-      linear-gradient(135deg, var(--concrete), var(--black));
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 18px;
-    text-align: center;
+  .schedule-head {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 18px 24px;
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
   }
-  .asset-preview.story { aspect-ratio: 9 / 16; }
-  .asset-preview .ph {
-    font-family: 'Anton', sans-serif;
-    font-size: 22px;
-    line-height: 1.05;
-    text-transform: uppercase;
-  }
-  .asset-meta {
-    padding: 10px 14px;
-    font-size: 11px;
-    color: var(--muted);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    border-top: 1px solid var(--line);
-  }
+  .schedule-head h3 { color: var(--cream); font-size: 18px; margin: 0; }
+  .schedule-head .meta { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(254,247,244,0.65); font-family: 'Poppins', sans-serif; font-weight: 600; }
+  .schedule-row { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 14px 24px; border-top: 1px solid var(--cream-deep); align-items: baseline; }
+  .schedule-row:first-of-type { border-top: none; }
+  .schedule-row .time { font-family: 'Poppins', sans-serif; font-weight: 700; color: var(--accent); font-size: 13px; letter-spacing: 0.04em; }
+  .schedule-row .what { font-size: 14px; color: var(--ink); }
+  .schedule-row .what strong { font-weight: 700; }
 
-  /* Pricing tiers */
-  .tier {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    padding: 32px;
-    display: flex;
-    flex-direction: column;
-  }
-  .tier.featured { border-color: var(--gold); position: relative; }
-  .tier.featured::before {
-    content: 'RECOMMENDED';
-    position: absolute;
-    top: -12px;
-    left: 24px;
-    background: var(--gold);
-    color: var(--black);
-    padding: 4px 10px;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    border-radius: 3px;
-  }
-  .tier-name {
-    font-family: 'Anton', sans-serif;
-    font-size: 22px;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    margin-bottom: 4px;
-  }
-  .tier-price {
-    font-family: 'Anton', sans-serif;
-    font-size: 52px;
-    color: var(--red);
-    line-height: 1;
-    margin-bottom: 4px;
-  }
-  .tier-price-sub { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
-  .tier ul { list-style: none; }
-  .tier ul li {
-    padding: 10px 0;
-    border-bottom: 1px dashed var(--line);
-    font-size: 14px;
-  }
-  .tier ul li::before {
-    content: '→';
-    color: var(--red);
-    margin-right: 10px;
-  }
+  /* 4-week ladder */
+  .ladder { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); counter-reset: wk; }
+  .week { counter-increment: wk; background: var(--cream); border: 1px solid var(--accent-line); border-radius: 14px; padding: 24px; position: relative; }
+  .week .tag { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+  .week h3 { font-size: 19px; margin: 0 0 10px; }
+  .week ul { padding-left: 16px; font-size: 13px; color: var(--ink-soft); margin: 8px 0 0; }
+  .week li { margin-bottom: 4px; }
+  .week .debrief { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--accent-line); font-size: 13px; font-style: italic; color: var(--ink); }
+  .week .debrief b { font-style: normal; font-weight: 700; color: var(--accent); }
 
-  /* Calendar (social) */
-  .calendar {
-    display: grid;
-    grid-template-columns: 90px repeat(4, 1fr);
-    gap: 1px;
-    background: var(--line);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    overflow: hidden;
-    font-size: 13px;
-  }
-  .calendar .cell {
-    background: var(--card);
-    padding: 14px;
-    min-height: 90px;
-  }
-  .calendar .cell.head {
-    background: var(--concrete);
-    font-family: 'Anton', sans-serif;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .calendar .cell.day-label {
-    background: var(--concrete);
-    font-family: 'Anton', sans-serif;
-    text-transform: uppercase;
-    color: var(--muted);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 14px;
-  }
-  .cell .format-tag {
-    display: inline-block;
-    background: var(--black);
-    color: var(--red);
-    padding: 2px 6px;
-    border-radius: 3px;
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    margin-bottom: 6px;
-    font-weight: 600;
-  }
-  .cell .copy {
-    color: var(--white);
-    font-size: 12px;
-    line-height: 1.4;
-  }
+  /* SSG cards */
+  .ssg { background: var(--dark-soft); border: 1px solid rgba(193,82,36,0.28); border-radius: 14px; padding: 24px; color: rgba(254,247,244,0.88); }
+  .ssg h3 { color: var(--cream); font-size: 17px; margin-bottom: 6px; }
+  .ssg .badge { display: inline-block; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 4px 10px; margin-bottom: 12px; }
+  .ssg p { font-size: 14px; line-height: 1.55; margin: 0; }
+  .ssg .src { display: block; margin-top: 10px; font-size: 11px; color: rgba(254,247,244,0.5); letter-spacing: 0.05em; text-transform: uppercase; }
 
-  /* Run of show */
-  .ros {
-    display: grid;
-    grid-template-columns: 110px 1fr 140px;
-    gap: 1px;
-    background: var(--line);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    overflow: hidden;
-  }
-  .ros .row {
-    display: contents;
-  }
-  .ros .row > div {
-    background: var(--card);
-    padding: 14px 18px;
-    font-size: 14px;
-  }
-  .ros .row.head > div {
-    background: var(--concrete);
-    font-family: 'Anton', sans-serif;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    font-size: 12px;
-  }
-  .ros .row > div:first-child {
-    font-family: 'JetBrains Mono', monospace;
-    color: var(--red);
-    font-weight: 500;
-  }
-  .ros .row > div:last-child {
-    color: var(--muted);
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-  }
+  /* Plays (action diagrams) */
+  .plays { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+  .play { background: var(--cream); border: 1px solid var(--accent-line); border-radius: 14px; overflow: hidden; }
+  .play svg { display: block; width: 100%; height: auto; background: var(--cream); }
+  .play .body { padding: 20px 22px; }
+  .play h3 { font-size: 17px; margin-bottom: 8px; display: flex; align-items: baseline; gap: 10px; }
+  .play h3 .key { font-family: 'Poppins', sans-serif; font-weight: 800; color: var(--accent); font-size: 12px; letter-spacing: 0.12em; }
+  .play p { font-size: 13.5px; color: var(--ink-soft); margin: 0 0 10px; }
+  .play .read { font-size: 12px; color: var(--ink); background: var(--accent-soft); padding: 8px 12px; border-radius: 6px; }
+  .play .read strong { color: var(--accent-deep); font-weight: 700; }
 
-  /* Budget */
-  .budget {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-  }
-  @media (max-width: 800px) { .budget { grid-template-columns: 1fr; } }
-  .budget-card {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    padding: 28px;
-  }
-  .budget-card.revenue { border-left: 4px solid var(--green); }
-  .budget-card.expense { border-left: 4px solid var(--red); }
-  .budget-card h4 {
-    font-family: 'Anton', sans-serif;
-    font-size: 24px;
-    text-transform: uppercase;
-    margin-bottom: 20px;
-  }
-  .budget-line {
-    display: flex;
-    justify-content: space-between;
-    padding: 8px 0;
-    border-bottom: 1px dashed var(--line);
-    font-size: 14px;
-  }
-  .budget-line.total {
-    margin-top: 16px;
-    padding-top: 16px;
-    border-top: 2px solid var(--white);
-    border-bottom: none;
-    font-family: 'Anton', sans-serif;
-    font-size: 20px;
-    text-transform: uppercase;
-  }
-  .net {
-    grid-column: 1 / -1;
-    background: linear-gradient(135deg, var(--red), var(--red-dim));
-    color: white;
-    padding: 28px;
-    border-radius: 8px;
-    text-align: center;
-  }
-  .net .label {
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    margin-bottom: 8px;
-  }
-  .net .amount {
-    font-family: 'Anton', sans-serif;
-    font-size: 64px;
-    line-height: 1;
-  }
+  /* Frisco panel */
+  .frisco-grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .frisco-card { background: var(--cream); border: 1px solid var(--accent-line); border-radius: 14px; padding: 26px; }
+  .frisco-card h3 { font-size: 18px; margin-bottom: 10px; }
+  .frisco-card .icon { width: 38px; height: 38px; border-radius: 10px; background: var(--accent-soft); display: flex; align-items: center; justify-content: center; color: var(--accent); font-weight: 800; margin-bottom: 14px; font-family: 'Poppins', sans-serif; font-size: 18px; }
+  .frisco-card ul { font-size: 14px; color: var(--ink-soft); padding-left: 18px; margin: 8px 0 0; }
+  .frisco-card .note { font-size: 12.5px; color: var(--muted); margin-top: 12px; font-style: italic; }
 
-  /* Lists */
-  ul.checklist { list-style: none; }
-  ul.checklist li {
-    padding: 10px 0 10px 32px;
-    border-bottom: 1px dashed var(--line);
-    position: relative;
-    font-size: 15px;
-  }
-  ul.checklist li::before {
-    content: '';
-    position: absolute;
-    left: 0; top: 14px;
-    width: 18px; height: 18px;
-    border: 2px solid var(--red);
-    border-radius: 3px;
-  }
-
-  /* KPI bars */
-  .kpi-row {
-    display: grid;
-    grid-template-columns: 1fr 100px;
-    gap: 12px;
-    align-items: center;
-    padding: 12px 0;
-    border-bottom: 1px dashed var(--line);
-  }
-  .kpi-bar {
-    height: 8px;
-    background: var(--concrete);
-    border-radius: 4px;
-    overflow: hidden;
-    position: relative;
-  }
-  .kpi-fill {
-    height: 100%;
-    background: linear-gradient(90deg, var(--red), var(--gold));
-    border-radius: 4px;
-  }
-  .kpi-label {
-    display: flex;
-    justify-content: space-between;
-    font-size: 13px;
-    margin-bottom: 6px;
-  }
-  .kpi-label .v { color: var(--gold); font-family: 'Anton', sans-serif; font-size: 15px; letter-spacing: 0.04em; }
-
-  /* Quote */
-  .quote {
-    background:
-      linear-gradient(135deg, var(--red) 0%, var(--red-dim) 100%);
-    padding: 60px 48px;
-    border-radius: 12px;
-    margin: 48px 0;
-    position: relative;
-    overflow: hidden;
-  }
-  .quote::before {
-    content: '"';
-    position: absolute;
-    top: -40px;
-    left: 20px;
-    font-family: 'Anton', sans-serif;
-    font-size: 280px;
-    color: rgba(255,255,255,0.12);
-    line-height: 1;
-  }
-  .quote p {
-    font-family: 'Anton', sans-serif;
-    font-size: clamp(32px, 4vw, 56px);
-    text-transform: uppercase;
-    line-height: 1.05;
-    position: relative;
-    z-index: 1;
-  }
+  /* Standards (flags + load) */
+  .flags { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .flag { background: var(--cream); border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; font-size: 14px; color: var(--ink); }
+  .flag strong { color: var(--accent-deep); }
+  section.surface-dark .flag { background: var(--dark-soft); color: rgba(254,247,244,0.85); border-left-color: var(--accent); }
+  section.surface-dark .flag strong { color: var(--accent); }
 
   /* Footer */
-  footer {
-    padding: 60px 0 80px;
-    border-top: 1px solid var(--line);
-    text-align: center;
-  }
-  footer .display { font-size: 80px; color: var(--red); margin-bottom: 16px; }
-  footer p { color: var(--muted); font-size: 14px; }
+  footer { background: var(--dark); color: rgba(254,247,244,0.55); padding: 60px 24px; }
+  footer .container { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 24px; }
+  footer .brand img { height: 32px; filter: brightness(0) saturate(100%) invert(94%) sepia(8%) saturate(380%) hue-rotate(330deg) brightness(102%) contrast(99%); }
+  footer .meta { font-size: 12px; line-height: 1.6; }
+  footer .meta a { color: var(--accent); border-bottom: 1px solid transparent; }
+  footer .meta a:hover { border-bottom-color: var(--accent); }
 
-  /* Print */
-  @media print {
-    nav.topnav { position: static; }
-    .hero { padding: 40px 0; }
-    section.block { padding: 40px 0; page-break-inside: avoid; }
-    .card:hover { transform: none; }
+  /* Misc utility */
+  .quote {
+    border-left: 4px solid var(--accent);
+    padding: 14px 22px;
+    background: var(--accent-soft);
+    border-radius: 0 8px 8px 0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: var(--ink);
+    font-size: 17px;
+    margin: 16px 0;
   }
+  section.surface-dark .quote { background: rgba(193,82,36,0.15); color: var(--cream); }
 
-  /* Mobile */
-  @media (max-width: 720px) {
-    .container { padding: 0 20px; }
-    section.block { padding: 56px 0; }
-    .nav-links { display: none; }
-    .calendar { grid-template-columns: 70px repeat(4, 1fr); font-size: 11px; }
-    .calendar .cell { padding: 8px; min-height: 80px; }
-    .cell .copy { font-size: 11px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 20px; font-size: 13px; color: var(--ink-soft); margin-bottom: 16px; }
+  .legend span { display: inline-flex; align-items: center; gap: 8px; }
+  .legend .sw { width: 12px; height: 12px; border-radius: 3px; }
+
+  @media (max-width: 640px) {
+    section { padding: 60px 20px; }
+    .hero { padding: 60px 20px 70px; }
+    .callout { padding: 28px; }
+    .schedule-row { grid-template-columns: 90px 1fr; padding: 12px 18px; }
   }
 </style>
 </head>
 <body>
 
-<nav class="topnav">
-  <div class="container">
-    <div class="brand"><span class="brand-mark">3D</span> 3Di Showdown</div>
-    <div class="nav-links">
-      <a href="#vision">Vision</a>
-      <a href="#brand">Brand</a>
-      <a href="#format">Format</a>
-      <a href="#timeline">90-Day</a>
-      <a href="#social">Social</a>
-      <a href="#sponsors">Sponsors</a>
-      <a href="#runofshow">Run-of-Show</a>
-      <a href="#budget">Budget</a>
-      <a href="#kpis">KPIs</a>
-    </div>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="container">
-    <span class="hero-eyebrow">Program Playbook · v1.0</span>
-    <h1 class="display">3Di<br/><span class="accent">Showdown</span></h1>
-    <p class="subtitle">A repeatable 3-on-3 basketball event series for 3Di Athletics — built so you can run it monthly with a small crew and scale it into a regional tour.</p>
-    <div class="meta">
-      <div><strong>Cadence</strong>Monthly + Quarterly Majors</div>
-      <div><strong>Format</strong>3v3 half-court · FIBA-style</div>
-      <div><strong>Year 1 Goal</strong>10 events · 200 teams · $30K net</div>
-      <div><strong>Owner</strong>3Di Athletics</div>
-    </div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="3Di Athletics home">
+      <img src="assets/3di-logo-accent.svg" alt="3Di Athletics" />
+      <span class="brand-label">3v3 Academy <span>· Playbook</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#way">The 3Di Way</a>
+      <a href="#ages">Age Bands</a>
+      <a href="#sessions">Sessions</a>
+      <a href="#ramp">4-Week</a>
+      <a href="#games">SSGs</a>
+      <a href="#plays">Plays</a>
+      <a href="#frisco">Frisco Layer</a>
+    </nav>
   </div>
 </header>
 
-<!-- ===== 1 VISION ===== -->
-<section class="block" id="vision">
-  <div class="container">
-    <span class="section-num">01 / VISION</span>
-    <h2 class="section-title display">Why 3x3<br/>Why Now</h2>
-    <p class="section-lede">3x3 is the highest-leverage product in grassroots basketball: low barrier for teams, high game density, content-rich, sponsorable, and stackable into a 12-month series. It's how 3Di builds an audience while running a profitable operation.</p>
-
-    <div class="stats">
-      <div class="stat"><div class="stat-num">90+</div><div class="stat-label">Games / event</div></div>
-      <div class="stat"><div class="stat-num">4</div><div class="stat-label">Courts to run 32 teams</div></div>
-      <div class="stat"><div class="stat-num">6 hrs</div><div class="stat-label">Event window</div></div>
-      <div class="stat"><div class="stat-num">10</div><div class="stat-label">Events / year</div></div>
-      <div class="stat"><div class="stat-num">$3K+</div><div class="stat-label">Net / monthly</div></div>
-    </div>
-
-    <div class="grid grid-3">
-      <div class="card red">
-        <span class="tag">Why it works</span>
-        <h3>Low barrier</h3>
-        <p>3 players + 1 alternate. A team is easier to assemble than 5v5. Sign-ups grow faster.</p>
-      </div>
-      <div class="card red">
-        <span class="tag">Why it works</span>
-        <h3>Content engine</h3>
-        <p>Short games + big plays every minute = constant clippable moments for reels and TikTok.</p>
-      </div>
-      <div class="card red">
-        <span class="tag">Why it works</span>
-        <h3>Stackable</h3>
-        <p>Same playbook, run 12x a year. Each event compounds your audience, sponsor base, and brand.</p>
-      </div>
+<a id="top"></a>
+<section class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow"><span class="dot"></span>3Di Athletics · Frisco, TX</span>
+    <h1 class="hero-title">3v3 Academy<br/><em>Playbook.</em></h1>
+    <p class="hero-sub">
+      The operating manual for our 3v3 sessions. Built on the master curriculum: coordination first, ball-handling second, constraints-led games third, strength and conditioning fourth. Adapted for our gyms, our age bands, and our North Texas calendar.
+    </p>
+    <div class="hero-meta">
+      <span><strong>Version 1.1</strong> · 2026 spring season</span>
+      <span><strong>Source:</strong> 3Di Athletics 3v3 Academy Curriculum v2.0</span>
+      <span><strong>For:</strong> head coaches, assistants, parent volunteers</span>
     </div>
   </div>
 </section>
 
-<!-- ===== CADENCE ===== -->
-<section class="block">
+<a id="way"></a>
+<section>
   <div class="container">
-    <span class="section-num">02 / CADENCE</span>
-    <h2 class="section-title display">The Hybrid Tour</h2>
-    <p class="section-lede">Monthly Showdowns drive cash flow and content. Quarterly Majors create tentpole sponsor moments. The Finale crowns a champion and earns press for next year.</p>
-
-    <div class="grid grid-3">
-      <div class="card">
-        <span class="tag">8 / year</span>
-        <h3>Monthly Showdown</h3>
-        <p style="color:var(--muted);font-size:14px;margin-bottom:14px;">1 day · 32–48 teams · 2–4 courts · $60–75 entry</p>
-        <p>Lean ops. The engine. Predictable revenue and weekly content.</p>
-      </div>
-      <div class="card gold">
-        <span class="tag">3 / year</span>
-        <h3>Quarterly Major</h3>
-        <p style="color:var(--muted);font-size:14px;margin-bottom:14px;">1–2 days · 64–128 teams · 4–6 courts · $125 entry</p>
-        <p>Mid production. Lights, MC, livestream. Justifies bigger sponsor asks.</p>
-      </div>
-      <div class="card gold">
-        <span class="tag">1 / year</span>
-        <h3>The Finale</h3>
-        <p style="color:var(--muted);font-size:14px;margin-bottom:14px;">2 days · Top 32 invited · LED scoreboard · Broadcast</p>
-        <p>Full production. Crown the year's champion. Lock next year's sponsors.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== BRAND ===== -->
-<section class="block" id="brand">
-  <div class="container">
-    <span class="section-num">03 / BRAND & DESIGN</span>
-    <h2 class="section-title display">Look Loud.<br/>Sound Clear.</h2>
-    <p class="section-lede">A bold, condensed visual identity built for the court, the camera, and the feed. Replace these defaults if 3Di already owns a palette.</p>
-
-    <h3 class="display" style="font-size:28px;margin-bottom:16px;color:var(--red);">Color System</h3>
-    <div class="swatches">
-      <div class="swatch">
-        <div class="swatch-color" style="background:#0A0A0A;color:#F8F8F8;border:1px solid var(--line);">3Di Black</div>
-        <div class="swatch-meta"><strong>Primary Background</strong>#0A0A0A</div>
-      </div>
-      <div class="swatch">
-        <div class="swatch-color" style="background:#E63946;color:#fff;">Court Red</div>
-        <div class="swatch-meta"><strong>Primary Accent</strong>#E63946</div>
-      </div>
-      <div class="swatch">
-        <div class="swatch-color" style="background:#F8F8F8;color:#0A0A0A;">Crowd White</div>
-        <div class="swatch-meta"><strong>Text on Dark</strong>#F8F8F8</div>
-      </div>
-      <div class="swatch">
-        <div class="swatch-color" style="background:#F4B400;color:#0A0A0A;">Accent Gold</div>
-        <div class="swatch-meta"><strong>Champions Only</strong>#F4B400</div>
-      </div>
-      <div class="swatch">
-        <div class="swatch-color" style="background:#2A2A2A;color:#F8F8F8;">Concrete</div>
-        <div class="swatch-meta"><strong>Dividers · Cards</strong>#2A2A2A</div>
-      </div>
+    <div class="section-head">
+      <div class="kicker">01 · The 3Di Way</div>
+      <h2>One framework. One stack. One question.</h2>
+      <p class="lede">Every session priorities-up in the same order, every constraint changes one variable at a time, every debrief asks for one decision the player saw. That's the whole methodology.</p>
     </div>
 
-    <h3 class="display" style="font-size:28px;margin-bottom:16px;color:var(--red);">Typography</h3>
-    <div class="grid grid-3" style="margin-bottom:48px;">
-      <div class="card">
-        <span class="tag">Display</span>
-        <div class="display" style="font-size:48px;line-height:0.9;margin-bottom:8px;">ANTON</div>
-        <p style="font-size:13px;color:var(--muted);">Headlines, scoreboards, signage. All caps. Condensed.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Body</span>
-        <div style="font-family:'Inter',sans-serif;font-size:32px;font-weight:600;margin-bottom:8px;">Inter</div>
-        <p style="font-size:13px;color:var(--muted);">Captions, body copy, UI. Clean sans, 16–18px.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Numerals</span>
-        <div style="font-family:'JetBrains Mono',monospace;font-size:32px;font-weight:500;margin-bottom:8px;">21 — 18</div>
-        <p style="font-size:13px;color:var(--muted);">Tabular figures for scores, brackets, stat overlays.</p>
-      </div>
+    <h4>Priority Framework</h4>
+    <div class="pillars">
+      <div class="pillar"><span class="num">1</span><h3>Coordination</h3><p>Athletic ABCs first. Master the body before the ball — especially 8U–10U.</p></div>
+      <div class="pillar"><span class="num">2</span><h3>Ball Handling</h3><p>Individual skill — stationary handle, attack moves, finishing, shooting, passing.</p></div>
+      <div class="pillar"><span class="num">3</span><h3>CLA / SSGs</h3><p>Constraints-led approach + small-sided games. Where decisions live.</p></div>
+      <div class="pillar"><span class="num">4</span><h3>S&amp;C</h3><p>Strength, speed, plyos, recovery. Layered in age-appropriate doses.</p></div>
     </div>
 
-    <h3 class="display" style="font-size:28px;margin-bottom:16px;color:var(--red);">Asset Template Library</h3>
-    <p style="color:var(--muted);margin-bottom:24px;font-size:14px;">Build these once in Figma, reuse forever. Each event = same templates, different copy.</p>
-    <div class="assets">
-      <div class="asset-frame">
-        <div class="asset-preview"><div class="ph">3Di<br/>Showdown<br/>Jun 14</div></div>
-        <div class="asset-meta">IG Post · 1080×1080</div>
-      </div>
-      <div class="asset-frame">
-        <div class="asset-preview story"><div class="ph">Reg<br/>Opens<br/>Today</div></div>
-        <div class="asset-meta">IG Story · 1080×1920</div>
-      </div>
-      <div class="asset-frame">
-        <div class="asset-preview"><div class="ph">Bracket<br/>Reveal</div></div>
-        <div class="asset-meta">Bracket Slide</div>
-      </div>
-      <div class="asset-frame">
-        <div class="asset-preview"><div class="ph">Player<br/>of the<br/>Day</div></div>
-        <div class="asset-meta">Spotlight Card</div>
-      </div>
-      <div class="asset-frame">
-        <div class="asset-preview"><div class="ph" style="color:var(--gold);">21<br/>—<br/>18</div></div>
-        <div class="asset-meta">Final Score</div>
-      </div>
-      <div class="asset-frame">
-        <div class="asset-preview"><div class="ph" style="color:var(--gold);">Champ<br/>★</div></div>
-        <div class="asset-meta">Champion Drop</div>
-      </div>
+    <div class="callout">
+      <h3>The 3Di Constraint Stack</h3>
+      <ol>
+        <li>Pick <strong>ONE</strong> skill focus for the day.</li>
+        <li>Pick <strong>ONE</strong> constraint that forces that skill to emerge.</li>
+        <li>Play a game. Watch. Adjust <strong>ONE</strong> constraint. Play again.</li>
+        <li>Debrief with <strong>ONE</strong> question — "what did you see?"</li>
+      </ol>
+      <div class="rule">3Di Rule of Thumb: change only ONE constraint at a time. Stacking constraints confuses young athletes.</div>
     </div>
-  </div>
-</section>
 
-<!-- QUOTE BREAK -->
-<section style="padding:40px 0;">
-  <div class="container">
-    <div class="quote">
-      <p>The game is 10 minutes.<br/>The brand is forever.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===== FORMAT ===== -->
-<section class="block" id="format">
-  <div class="container">
-    <span class="section-num">04 / FORMAT</span>
-    <h2 class="section-title display">Rules of the<br/>Showdown</h2>
-    <p class="section-lede">FIBA 3x3 conventions, simplified for grassroots. Same rules every event — players learn once, play forever.</p>
-
-    <div class="grid grid-2">
+    <div style="margin-top:40px; display:grid; gap:18px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
       <div class="card">
-        <span class="tag">The game</span>
-        <h3>How a game ends</h3>
-        <ul style="list-style:none;font-size:14px;">
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ First to <strong>21 points</strong></li>
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ OR <strong>10-minute</strong> running clock</li>
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ 1 pt inside · <strong>2 pts</strong> beyond the arc</li>
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ Defense <strong>clears</strong> after a make</li>
-          <li style="padding:6px 0;">→ Team fouls 7+ → bonus FT</li>
+        <h4>Standard CLA Session Flow</h4>
+        <ul>
+          <li><b>10 min</b> · Movement warm-up</li>
+          <li><b>10–15 min</b> · Skill primer</li>
+          <li><b>15–20 min</b> · Constrained game</li>
+          <li><b>10–15 min</b> · Open game</li>
+          <li><b>5 min</b> · Debrief</li>
         </ul>
       </div>
       <div class="card">
-        <span class="tag">Structure</span>
-        <h3>Pool → Bracket</h3>
-        <ul style="list-style:none;font-size:14px;">
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ <strong>3 pool games</strong> guaranteed</li>
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ Top teams advance to <strong>single elim</strong></li>
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ <strong>Trophy</strong> + MVP per division</li>
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ Refs + TD select MVPs</li>
-          <li style="padding:6px 0;">→ Series points roll into Finale qualification</li>
+        <h4>The Key CLA Rules</h4>
+        <ul>
+          <li>Never stop play to correct mechanics more than once per game.</li>
+          <li>Ask questions; don't give answers.</li>
+          <li>Change constraints between rounds, not within.</li>
+          <li>Count repetitions of <em>decisions</em>, not repetitions of a drill.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Constraint Levers</h4>
+        <ul>
+          <li><b>Space</b> · bigger court → smaller</li>
+          <li><b>Numbers</b> · 3v2 → 2v3</li>
+          <li><b>Dribbles</b> · unlimited → 2 → 1 → 0</li>
+          <li><b>Passes</b> · any → 3 before shot</li>
+          <li><b>Time</b> · no clock → 5-second shot clock</li>
+          <li><b>Target</b> · any basket → paint only</li>
+          <li><b>Defense</b> · passive → live, deny</li>
         </ul>
       </div>
     </div>
+  </div>
+</section>
 
-    <h3 class="display" style="font-size:28px;margin:48px 0 16px;color:var(--red);">Divisions</h3>
+<a id="ages"></a>
+<section class="surface-dark">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">02 · Age Bands</div>
+      <h2>Different ages, different gigs.</h2>
+      <p class="lede">Ball size, basket height, session length, and even your coaching tone all shift between bands. Honor the gates — they're not arbitrary.</p>
+    </div>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>Division</th><th>Ages</th><th>Notes</th><th>Why</th></tr></thead>
+        <thead>
+          <tr>
+            <th>Age</th>
+            <th>Ball</th>
+            <th>Basket</th>
+            <th>Session Length</th>
+            <th>Coaching Style</th>
+          </tr>
+        </thead>
         <tbody>
-          <tr><td><strong>12U Boys / Girls</strong></td><td>Grades 5–6</td><td>Junior ball</td><td>Family draw, future loyalty</td></tr>
-          <tr><td><strong>14U Boys / Girls</strong></td><td>Grades 7–8</td><td>Regulation ball</td><td>Largest division typically</td></tr>
-          <tr><td><strong>16U Boys / Girls</strong></td><td>Grades 9–10</td><td>—</td><td>Highest level of play</td></tr>
-          <tr><td><strong>18U Boys / Girls</strong></td><td>Grades 11–12</td><td>—</td><td>College recruiting moments</td></tr>
-          <tr><td><strong>Open Men / Women</strong></td><td>18+</td><td>—</td><td>Weekend traffic, food + bar spend</td></tr>
+          <tr><td><strong>8U–10U</strong></td><td>Size 5 or 6</td><td>8–9 ft</td><td>45–60 min</td><td>Playful, simple, reactive</td></tr>
+          <tr><td><strong>11–13</strong></td><td>Size 6</td><td>10 ft</td><td>60–90 min</td><td>Challenge + question</td></tr>
+          <tr><td><strong>14–16</strong></td><td>Size 7</td><td>10 ft</td><td>90–120 min</td><td>Athlete-driven + analytical</td></tr>
         </tbody>
       </table>
     </div>
+    <div class="quote">"For 8U–10U, coordination IS most of the session. Don't apologize for it."</div>
   </div>
 </section>
 
-<!-- ===== TIMELINE ===== -->
-<section class="block" id="timeline">
+<a id="frisco"></a>
+<section>
   <div class="container">
-    <span class="section-num">05 / OPERATIONS</span>
-    <h2 class="section-title display">The 90-Day<br/>Countdown</h2>
-    <p class="section-lede">Every event runs on the same calendar. Once it's built, the work compresses — but Day One is the gold standard.</p>
-
-    <div class="timeline">
-      <div class="timeline-item">
-        <div class="timeline-day">T–90</div>
-        <div class="timeline-owner">Tournament Director</div>
-        <div class="timeline-text">Lock venue, sign contract, confirm date, set divisions, build registration page.</div>
+    <div class="section-head">
+      <div class="kicker">03 · Frisco Operating Layer</div>
+      <h2>How the 3Di Way runs in North Texas.</h2>
+      <p class="lede">The curriculum is universal. The way you execute it in Frisco depends on gyms, heat, and a tournament calendar that won't slow down. Localize on top of the framework — don't replace it.</p>
+    </div>
+    <div class="frisco-grid">
+      <div class="frisco-card">
+        <div class="icon">FY</div>
+        <h3>Frisco Year-Round Calendar</h3>
+        <ul>
+          <li><b>Jan–Mar:</b> school-team-friendly evenings, two 60-min skill blocks/week.</li>
+          <li><b>Apr–Jun:</b> AAU/select overlap — pivot to one 90-min decision-heavy block + one S&amp;C block.</li>
+          <li><b>Jul–Aug:</b> camp-mode — 4-week sprint per band, mornings only when feasible.</li>
+          <li><b>Sep–Dec:</b> rebuild fundamentals; reset the constraint stack from Week 1 of the curriculum.</li>
+        </ul>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-day">T–75</div>
-        <div class="timeline-owner">Marketing</div>
-        <div class="timeline-text">Sponsor outreach kickoff — pitch deck out to cold list. First teaser content live.</div>
+      <div class="frisco-card">
+        <div class="icon">☼</div>
+        <h3>DFW Heat Protocol (May–Sept)</h3>
+        <ul>
+          <li>Indoor only when heat index &gt; 95°F (locks Apr through Oct most years).</li>
+          <li>Water breaks every 15 min regardless of session length.</li>
+          <li>Park sessions: 8–10 AM max; cancel above 100°F real-feel.</li>
+          <li>Bring electrolytes — sweat rate in DFW summer is no joke.</li>
+        </ul>
+        <p class="note">If they're flushed, dizzy, or stopped sweating — they're sitting. No exceptions.</p>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-day">T–60</div>
-        <div class="timeline-owner">Ops</div>
-        <div class="timeline-text">Confirm officials, photographer, videographer, MC/DJ, insurance.</div>
+      <div class="frisco-card">
+        <div class="icon">⌂</div>
+        <h3>Gym Sourcing Framework</h3>
+        <ul>
+          <li><b>Tier 1:</b> 3Di home court (preferred — full reps with our court markings).</li>
+          <li><b>Tier 2:</b> Frisco ISD / Prosper ISD rentals — book weeknight 6–9 PM 4 weeks ahead.</li>
+          <li><b>Tier 3:</b> rec centers (FAC, Frisco Athletic Center) — backup for SSG-heavy days; tight footprint is fine for 3v3.</li>
+          <li><b>Tier 4:</b> driveway / park half-court — only for 1v1 + handle work, never SSG without clean floor.</li>
+        </ul>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-day">T–45</div>
-        <div class="timeline-owner">Marketing</div>
-        <div class="timeline-text">Social campaign begins — event reveal, hype reel, registration push. Early-bird opens.</div>
+      <div class="frisco-card">
+        <div class="icon">⟡</div>
+        <h3>DFW Tournament Cadence</h3>
+        <ul>
+          <li>Friday-night travel is the norm — Saturday AM you'll have stiff legs. Build a 15-min activation circuit before tip.</li>
+          <li>Most local tourneys schedule 2 games + 1 same-day game. Plan a between-game protein + hydration ritual.</li>
+          <li>Two-game Saturdays mean Monday's session is debrief + recovery, not load.</li>
+          <li>Track tournaments in a shared calendar so 14–16 group can adjust S&amp;C around them.</li>
+        </ul>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-day">T–30</div>
-        <div class="timeline-owner">TD + Marketing</div>
-        <div class="timeline-text">Early-bird deadline. First reminder to past teams. Sponsor signatures locked.</div>
+      <div class="frisco-card">
+        <div class="icon">⌇</div>
+        <h3>Frisco Community Touchpoints</h3>
+        <ul>
+          <li>Top Muslim Hoopers Invitational alumni — recruit assistant coaches from prior camp staff.</li>
+          <li>3Di Boys Basketball Camp feedback (2025) — keep what's in the responses sheet; iterate quarterly.</li>
+          <li>Parent volunteer pipeline — every 8U–10U session benefits from a second adult for water + sub rotation.</li>
+        </ul>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-day">T–21</div>
-        <div class="timeline-owner">Ops</div>
-        <div class="timeline-text">Order trophies, print banners, finalize merch design. Final ref roster set.</div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-day">T–14</div>
-        <div class="timeline-owner">Marketing</div>
-        <div class="timeline-text">Daily content (carousels + reels). All sponsor activations confirmed in writing.</div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-day">T–7</div>
-        <div class="timeline-owner">TD</div>
-        <div class="timeline-text">Bracket draw + schedule released to teams. Volunteer brief sent. Gear checked.</div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-day">T–3</div>
-        <div class="timeline-owner">TD + Ops</div>
-        <div class="timeline-text">Run-of-show finalized. Walkthrough. All printing complete.</div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-day">T–1</div>
-        <div class="timeline-owner">Full team</div>
-        <div class="timeline-text">Setup. Sound check. B-roll of empty venue. Team brief in person.</div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-day">Event Day</div>
-        <div class="timeline-owner">All hands</div>
-        <div class="timeline-text">Execute the run-of-show. Live social. Capture everything.</div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-day">T+1</div>
-        <div class="timeline-owner">Marketing</div>
-        <div class="timeline-text">Champion graphics. Sponsor thank-yous. Photo teaser drop.</div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-day">T+3</div>
-        <div class="timeline-owner">Marketing</div>
-        <div class="timeline-text">Recap reel. Full photo gallery delivered. Leaderboard updated.</div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-day">T+7</div>
-        <div class="timeline-owner">TD</div>
-        <div class="timeline-text">Post-mortem. Financials closed. Next event registration opens.</div>
+      <div class="frisco-card">
+        <div class="icon">✓</div>
+        <h3>Pre-Session Checklist (Frisco)</h3>
+        <ul>
+          <li>Court access confirmed 24h prior.</li>
+          <li>Water + extras for 1.5× the roster.</li>
+          <li>Cones (6), speed ladder, plyo box (12–24"), balls in correct size for the band.</li>
+          <li>One-line goal for the session printed at the top of the plan.</li>
+          <li>Heat index check the morning of.</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== STAFFING ===== -->
-<section class="block">
+<a id="sessions"></a>
+<section class="surface-dark">
   <div class="container">
-    <span class="section-num">06 / STAFFING</span>
-    <h2 class="section-title display">Who's on Court</h2>
-    <p class="section-lede">Rule of thumb: 1 staff per 4 teams. A 32-team event runs cleanly with 8–10 humans + officials.</p>
+    <div class="section-head">
+      <div class="kicker">04 · Session Templates</div>
+      <h2>Practice plans you can run tomorrow.</h2>
+      <p class="lede">Two formats: 1-hour (6 kids, 1 coach) and 2-hour (9 kids, 2 coaches with stations). Times in the templates are firm anchors — if you're behind, cut the next drill and protect the SSG block.</p>
+    </div>
 
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Role</th><th>Count</th><th>Day Rate</th><th>What they own</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Tournament Director</strong></td><td>1</td><td>$300 / Owner</td><td>End-to-end accountability</td></tr>
-          <tr><td><strong>Court Marshal</strong></td><td>1 per court</td><td>$150</td><td>Keeps games on time, resolves disputes</td></tr>
-          <tr><td><strong>Officials (refs)</strong></td><td>1–2 per court</td><td>$30–40 / hr</td><td>Call the game. Certified preferred.</td></tr>
-          <tr><td><strong>Scorer / Stats</strong></td><td>1 per court</td><td>$75</td><td>Score, fouls, time</td></tr>
-          <tr><td><strong>Check-In Lead</strong></td><td>1</td><td>$100</td><td>Front desk. Waivers. Wristbands.</td></tr>
-          <tr><td><strong>Volunteers</strong></td><td>2–3</td><td>T-shirt + lunch</td><td>Wayfinding, water, support</td></tr>
-          <tr><td><strong>MC / DJ</strong></td><td>1</td><td>$200–400</td><td>Vibe. Sponsor reads. Hype.</td></tr>
-          <tr><td><strong>Photographer</strong></td><td>1</td><td>$400–600</td><td>Stills · same-day delivery</td></tr>
-          <tr><td><strong>Videographer</strong></td><td>1</td><td>$500–800</td><td>Reel + recap</td></tr>
-          <tr><td><strong>Social Manager</strong></td><td>1</td><td>$200</td><td>Live posting, stories, captures</td></tr>
-          <tr><td><strong>Merch Lead</strong></td><td>1</td><td>$100</td><td>Booth · Square reader · inventory</td></tr>
-          <tr><td><strong>Medical / First Aid</strong></td><td>1</td><td>$150</td><td>EMT for Majors+</td></tr>
-        </tbody>
-      </table>
+    <div class="grid two">
+      <div class="schedule">
+        <div class="schedule-head"><h3>8U–10U · 1 Hour</h3><span class="meta">6 Kids · 1 Coach</span></div>
+        <div class="schedule-row"><span class="time">0:00–0:08</span><span class="what">Warm-up · Skips + Bounds + Balance Stick</span></div>
+        <div class="schedule-row"><span class="time">0:08–0:15</span><span class="what">Ball intro · 5-Move Stationary Warm-Up (Lancaster)</span></div>
+        <div class="schedule-row"><span class="time">0:15–0:25</span><span class="what">Footwork · Jump Stop Series (Phil Handy)</span></div>
+        <div class="schedule-row"><span class="time">0:25–0:35</span><span class="what">SSG · 3v3 No-Dribble Passing Game</span></div>
+        <div class="schedule-row"><span class="time">0:35–0:45</span><span class="what">Finishing · Mikan + Rhythm Layup</span></div>
+        <div class="schedule-row"><span class="time">0:45–0:55</span><span class="what">Open game · 3v3 Scramble</span></div>
+        <div class="schedule-row"><span class="time">0:55–1:00</span><span class="what">Cool-down · Walk lap + 3 stretches</span></div>
+      </div>
+
+      <div class="schedule">
+        <div class="schedule-head"><h3>11–13 · 1 Hour</h3><span class="meta">6 Kids · 1 Coach</span></div>
+        <div class="schedule-row"><span class="time">0:00–0:08</span><span class="what">Warm-up · full dynamic sequence</span></div>
+        <div class="schedule-row"><span class="time">0:08–0:18</span><span class="what">Handle · Combo Move Library (Lancaster + Hanlen)</span></div>
+        <div class="schedule-row"><span class="time">0:18–0:28</span><span class="what">Shooting · Catch-and-Shoot Spot Work (Hanlen)</span></div>
+        <div class="schedule-row"><span class="time">0:28–0:43</span><span class="what">SSG · 1v1 King of Court → 2v2 Drive-and-Kick</span></div>
+        <div class="schedule-row"><span class="time">0:43–0:53</span><span class="what">Decision · Guard-the-Line Closeout</span></div>
+        <div class="schedule-row"><span class="time">0:53–0:58</span><span class="what">Open game · 3v3 free play</span></div>
+        <div class="schedule-row"><span class="time">0:58–1:00</span><span class="what">Debrief · one question</span></div>
+      </div>
+
+      <div class="schedule">
+        <div class="schedule-head"><h3>14–16 · 1 Hour</h3><span class="meta">6 Kids · 1 Coach</span></div>
+        <div class="schedule-row"><span class="time">0:00–0:08</span><span class="what">Warm-up + activation</span></div>
+        <div class="schedule-row"><span class="time">0:08–0:18</span><span class="what">Skill · Phil Handy Finishing Circuit (all 6)</span></div>
+        <div class="schedule-row"><span class="time">0:18–0:28</span><span class="what">Attack · Two-Dribble Pull-Up + Hesi</span></div>
+        <div class="schedule-row"><span class="time">0:28–0:43</span><span class="what">SSG · 1v1 Limit Series (Hanlen rounds)</span></div>
+        <div class="schedule-row"><span class="time">0:43–0:55</span><span class="what">Full game · 3v3 Read &amp; React + Shell Read</span></div>
+        <div class="schedule-row"><span class="time">0:55–0:58</span><span class="what">Cool-down</span></div>
+        <div class="schedule-row"><span class="time">0:58–1:00</span><span class="what">Debrief · one question</span></div>
+      </div>
+
+      <div class="schedule">
+        <div class="schedule-head"><h3>11–13 · 2 Hours</h3><span class="meta">9 Kids · 2 Coaches</span></div>
+        <div class="schedule-row"><span class="time">0:00–0:10</span><span class="what">Warm-up · full dynamic, together</span></div>
+        <div class="schedule-row"><span class="time">0:10–0:25</span><span class="what">Station · A: Combo Move + Hesi / B: Ladder + Pro Agility</span></div>
+        <div class="schedule-row"><span class="time">0:25–0:40</span><span class="what">Station · A: Catch-and-Shoot + Side-Shoulder BDT / B: 3-Pass Decision + Pressure Passing</span></div>
+        <div class="schedule-row"><span class="time">0:40–1:00</span><span class="what">SSG block 1 · 2v2 Drive-and-Kick + 1v1 King of Court</span></div>
+        <div class="schedule-row"><span class="time">1:00–1:05</span><span class="what">Water</span></div>
+        <div class="schedule-row"><span class="time">1:05–1:20</span><span class="what">Deep dive · A: Finishing (Floater/Euro) / B: Shell Read Rotation</span></div>
+        <div class="schedule-row"><span class="time">1:20–1:40</span><span class="what">SSG block 2 · 3v3 Paint Touch + 3v3 Battleship</span></div>
+        <div class="schedule-row"><span class="time">1:40–1:50</span><span class="what">S&amp;C · push-ups, split squat, dead bug, lateral shuffle sprint</span></div>
+        <div class="schedule-row"><span class="time">1:50–2:00</span><span class="what">Cool-down + debrief</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ===== SOCIAL ===== -->
-<section class="block" id="social">
+<a id="ramp"></a>
+<section>
   <div class="container">
-    <span class="section-num">07 / SOCIAL</span>
-    <h2 class="section-title display">The 4-Week<br/>Content Engine</h2>
-    <p class="section-lede">Every event uses the same calendar. Reveal → Hype → Social Proof → Urgency. Stack 12 events a year and you've got 48 weeks of content.</p>
+    <div class="section-head">
+      <div class="kicker">05 · 4-Week Progression</div>
+      <h2>The standard ramp.</h2>
+      <p class="lede">Run this on every new cohort, every camp, and every fall reset. Each week shifts the constraint AND the debrief question — that's the engine.</p>
+    </div>
+    <div class="ladder">
+      <div class="week">
+        <div class="tag">Week 1</div>
+        <h3>Foundation &amp; Intro</h3>
+        <ul>
+          <li>Movement ABCs + basic handle</li>
+          <li>Intro CLA games</li>
+          <li>SSG constraint: <b>no dribble</b></li>
+          <li>S&amp;C: push-up, squat, plank</li>
+        </ul>
+        <div class="debrief"><b>Debrief:</b> "What does good spacing look like?"</div>
+      </div>
+      <div class="week">
+        <div class="tag">Week 2</div>
+        <h3>Attack &amp; Shoot</h3>
+        <ul>
+          <li>Attack moves + finishing circuit</li>
+          <li>Catch-and-shoot + 1v1 reads</li>
+          <li>SSG constraint: <b>2-dribble limit</b></li>
+          <li>S&amp;C: inverted row, split squat, dead bug</li>
+        </ul>
+        <div class="debrief"><b>Debrief:</b> "When did you see the opening? Did you take it?"</div>
+      </div>
+      <div class="week">
+        <div class="tag">Week 3</div>
+        <h3>Decisions &amp; Reads</h3>
+        <ul>
+          <li>Decision-making + perception-action</li>
+          <li>3v3 CLA games front and center</li>
+          <li>SSG constraint: <b>3 passes before shot</b></li>
+          <li>S&amp;C: box jump, broad jump, lateral shuffle</li>
+        </ul>
+        <div class="debrief"><b>Debrief:</b> "What did the defense show you? What did you do?"</div>
+      </div>
+      <div class="week">
+        <div class="tag">Week 4</div>
+        <h3>Competition Week</h3>
+        <ul>
+          <li>Mostly SSGs — Battleship + Bingo</li>
+          <li>King of the Court tournament</li>
+          <li>Full S&amp;C circuit</li>
+          <li>Goal setting for next cycle</li>
+        </ul>
+        <div class="debrief"><b>Debrief:</b> "What's your go-to move? Your weakness? Set a goal."</div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <h3 class="display" style="font-size:24px;margin-bottom:14px;color:var(--red);">Week –4 · Reveal</h3>
-    <div class="calendar" style="margin-bottom:28px;">
-      <div class="cell head">Day</div>
-      <div class="cell head">Mon</div>
-      <div class="cell head">Wed</div>
-      <div class="cell head">Fri</div>
-      <div class="cell head">Sun</div>
-      <div class="cell day-label">Format</div>
-      <div class="cell"><span class="format-tag">Carousel</span><div class="copy">"3Di Showdown is back. [Date]. [Venue]."</div></div>
-      <div class="cell"><span class="format-tag">Reel</span><div class="copy">"Why we play 3x3" — fast cuts, energy</div></div>
-      <div class="cell"><span class="format-tag">Story</span><div class="copy">Registration opens — link in bio</div></div>
-      <div class="cell"><span class="format-tag">Reel</span><div class="copy">Throwback: best plays from last event</div></div>
+<a id="games"></a>
+<section class="surface-dark">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">06 · SSG Highlights</div>
+      <h2>Marquee small-sided games.</h2>
+      <p class="lede">From the 17-game library — the seven we run most often. Each one isolates a decision pattern. Mix and match across age bands.</p>
+    </div>
+    <div class="grid three">
+      <div class="ssg"><span class="badge">SSG 1 · All Ages</span><h3>1v1 King of the Court</h3><p>Winner stays. 2-dribble limit. The cleanest competitive primer in the library.</p><span class="src">Basketball Immersion</span></div>
+      <div class="ssg"><span class="badge">SSG 2 · 11–16</span><h3>2v2 Drive-and-Kick</h3><p>Wing drives, corner must shoot within 2 seconds. Forces the gravity-and-spray decision.</p><span class="src">Basketball Immersion</span></div>
+      <div class="ssg"><span class="badge">SSG 6 · All Ages</span><h3>3v3 Battleship</h3><p>Five offensive actions to "sink ships." Gamifies habit reps without killing decision-making.</p><span class="src">Chris Oliver</span></div>
+      <div class="ssg"><span class="badge">SSG 8 · All Ages</span><h3>3v3 Tic-Tac-Toe</h3><p>Nine tactical concepts in a grid; three-in-a-row wins. Best small-sided game we run.</p><span class="src">Chris Oliver</span></div>
+      <div class="ssg"><span class="badge">SSG 10 · All Ages</span><h3>3v3 No-Dribble Passing</h3><p>Pass and cut only. Three-second hold limit. The week-one anchor on every cohort ramp.</p><span class="src">Brian McCormick</span></div>
+      <div class="ssg"><span class="badge">SSG 12 · 14–16</span><h3>1v1 Limit Series</h3><p>Constraint rounds: 1 dribble → dominant only → no dribble → free. Pure Hanlen.</p><span class="src">Drew Hanlen</span></div>
+      <div class="ssg"><span class="badge">SSG 16 · All Ages</span><h3>Paint Touch Game</h3><p>Must touch paint before any shot. Best constraint we have for fixing spacing drift.</p><span class="src">Basketball Immersion</span></div>
+    </div>
+  </div>
+</section>
+
+<a id="plays"></a>
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">07 · Set Actions</div>
+      <h2>The plays — when self-organization needs help.</h2>
+      <p class="lede">Constraints first. But when 11–16 cohorts need a shared vocabulary for tournament play, these are the three actions we teach. Each one is a decision, not a script.</p>
     </div>
 
-    <h3 class="display" style="font-size:24px;margin-bottom:14px;color:var(--red);">Week –3 · Hype</h3>
-    <div class="calendar" style="margin-bottom:28px;">
-      <div class="cell head">Day</div>
-      <div class="cell head">Mon</div>
-      <div class="cell head">Wed</div>
-      <div class="cell head">Fri</div>
-      <div class="cell head">Sun</div>
-      <div class="cell day-label">Format</div>
-      <div class="cell"><span class="format-tag">Carousel</span><div class="copy">"Here's how it works" — 5-slide explainer</div></div>
-      <div class="cell"><span class="format-tag">Reel</span><div class="copy">Player spotlight #1 (returning standout)</div></div>
-      <div class="cell"><span class="format-tag">Post</span><div class="copy">Title sponsor announcement</div></div>
-      <div class="cell"><span class="format-tag">Story</span><div class="copy">Poll: "Which division has the most heat?"</div></div>
+    <div class="legend">
+      <span><span class="sw" style="background:#1A1410"></span>Offense</span>
+      <span><span class="sw" style="background:#C15224"></span>Movement</span>
+      <span><span class="sw" style="background:rgba(193,82,36,0.35); border:1.5px dashed #C15224"></span>Pass</span>
+      <span><span class="sw" style="background:#F4E8E1; border:1px solid #C15224"></span>Court</span>
     </div>
 
-    <h3 class="display" style="font-size:24px;margin-bottom:14px;color:var(--red);">Week –2 · Social Proof</h3>
-    <div class="calendar" style="margin-bottom:28px;">
-      <div class="cell head">Day</div>
-      <div class="cell head">Mon</div>
-      <div class="cell head">Wed</div>
-      <div class="cell head">Fri</div>
-      <div class="cell head">Sun</div>
-      <div class="cell day-label">Format</div>
-      <div class="cell"><span class="format-tag">Reel</span><div class="copy">"Day in the life of a Showdown" — BTS</div></div>
-      <div class="cell"><span class="format-tag">Carousel</span><div class="copy">"Featured teams" (4 to watch)</div></div>
-      <div class="cell"><span class="format-tag">Post</span><div class="copy">"X teams locked in. Y spots left." (urgency)</div></div>
-      <div class="cell"><span class="format-tag">Reel</span><div class="copy">Coach quote / trash-talk Sunday</div></div>
+    <div class="plays">
+      <div class="play">
+        <svg viewBox="0 0 320 220" preserveAspectRatio="xMidYMid meet">
+          <rect x="0" y="0" width="320" height="220" fill="#F4E8E1"/>
+          <rect x="10" y="10" width="300" height="200" fill="none" stroke="#C15224" stroke-width="2"/>
+          <path d="M 160 10 V 210" stroke="#C15224" stroke-width="1.5" stroke-dasharray="3,4"/>
+          <rect x="120" y="10" width="80" height="50" fill="none" stroke="#C15224" stroke-width="1.5"/>
+          <circle cx="160" cy="60" r="6" fill="none" stroke="#C15224" stroke-width="1.5"/>
+          <circle cx="160" cy="32" r="3" fill="#C15224"/>
+          <!-- players -->
+          <circle cx="80" cy="100" r="11" fill="#1A1410"/><text x="80" y="104" font-size="11" fill="#FEF7F4" text-anchor="middle" font-weight="700">1</text>
+          <circle cx="240" cy="100" r="11" fill="#1A1410"/><text x="240" y="104" font-size="11" fill="#FEF7F4" text-anchor="middle" font-weight="700">2</text>
+          <circle cx="160" cy="160" r="11" fill="#1A1410"/><text x="160" y="164" font-size="11" fill="#FEF7F4" text-anchor="middle" font-weight="700">3</text>
+          <!-- DHO movement arrow -->
+          <path d="M 80 100 Q 130 80 160 100" fill="none" stroke="#C15224" stroke-width="2.5" stroke-dasharray="4,4"/>
+          <polygon points="160,100 152,94 152,106" fill="#C15224"/>
+          <!-- 1 cuts to corner -->
+          <path d="M 80 100 Q 60 140 70 180" fill="none" stroke="#C15224" stroke-width="2.5"/>
+          <polygon points="70,180 64,172 76,172" fill="#C15224"/>
+          <!-- 3 to wing -->
+          <path d="M 160 160 Q 200 130 240 100" fill="none" stroke="#C15224" stroke-width="2.5"/>
+        </svg>
+        <div class="body">
+          <h3><span class="key">P-01</span>DHO Sweep</h3>
+          <p>1 dribbles toward middle, hands off to cutting 2. 3 fills weak-side wing as 1 sprints corner. Live action off the handoff.</p>
+          <div class="read"><strong>Read:</strong> defender chases over → 2 turns the corner; defender goes under → 2 pulls up.</div>
+        </div>
+      </div>
+
+      <div class="play">
+        <svg viewBox="0 0 320 220" preserveAspectRatio="xMidYMid meet">
+          <rect x="0" y="0" width="320" height="220" fill="#F4E8E1"/>
+          <rect x="10" y="10" width="300" height="200" fill="none" stroke="#C15224" stroke-width="2"/>
+          <path d="M 160 10 V 210" stroke="#C15224" stroke-width="1.5" stroke-dasharray="3,4"/>
+          <rect x="120" y="10" width="80" height="50" fill="none" stroke="#C15224" stroke-width="1.5"/>
+          <circle cx="160" cy="60" r="6" fill="none" stroke="#C15224" stroke-width="1.5"/>
+          <circle cx="160" cy="32" r="3" fill="#C15224"/>
+          <!-- players -->
+          <circle cx="160" cy="100" r="11" fill="#1A1410"/><text x="160" y="104" font-size="11" fill="#FEF7F4" text-anchor="middle" font-weight="700">1</text>
+          <circle cx="100" cy="160" r="11" fill="#1A1410"/><text x="100" y="164" font-size="11" fill="#FEF7F4" text-anchor="middle" font-weight="700">2</text>
+          <circle cx="220" cy="160" r="11" fill="#1A1410"/><text x="220" y="164" font-size="11" fill="#FEF7F4" text-anchor="middle" font-weight="700">3</text>
+          <!-- 2 sets screen on 3's defender, slips to rim -->
+          <line x1="100" y1="160" x2="200" y2="150" stroke="#C15224" stroke-width="2.5"/>
+          <polygon points="200,150 193,144 193,156" fill="#C15224"/>
+          <path d="M 200 150 Q 200 110 160 70" fill="none" stroke="#C15224" stroke-width="2.5" stroke-dasharray="4,4"/>
+          <polygon points="160,70 153,76 167,76" fill="#C15224"/>
+          <!-- 3 lifts to wing -->
+          <path d="M 220 160 Q 250 130 240 90" fill="none" stroke="#C15224" stroke-width="2.5"/>
+          <polygon points="240,90 234,98 246,98" fill="#C15224"/>
+        </svg>
+        <div class="body">
+          <h3><span class="key">P-02</span>STS Slip</h3>
+          <p>2 sprints to screen for 3, slips to rim before contact. 3 lifts to wing for a clean catch. 1 reads the help.</p>
+          <div class="read"><strong>Read:</strong> tag defender helps → kick to 3 in the corner; no help → 1 throws to slip-roll 2 in paint.</div>
+        </div>
+      </div>
+
+      <div class="play">
+        <svg viewBox="0 0 320 220" preserveAspectRatio="xMidYMid meet">
+          <rect x="0" y="0" width="320" height="220" fill="#F4E8E1"/>
+          <rect x="10" y="10" width="300" height="200" fill="none" stroke="#C15224" stroke-width="2"/>
+          <path d="M 160 10 V 210" stroke="#C15224" stroke-width="1.5" stroke-dasharray="3,4"/>
+          <rect x="120" y="10" width="80" height="50" fill="none" stroke="#C15224" stroke-width="1.5"/>
+          <circle cx="160" cy="60" r="6" fill="none" stroke="#C15224" stroke-width="1.5"/>
+          <circle cx="160" cy="32" r="3" fill="#C15224"/>
+          <!-- 1 wing -->
+          <circle cx="220" cy="120" r="11" fill="#1A1410"/><text x="220" y="124" font-size="11" fill="#FEF7F4" text-anchor="middle" font-weight="700">1</text>
+          <!-- 2 corner -->
+          <circle cx="280" cy="180" r="11" fill="#1A1410"/><text x="280" y="184" font-size="11" fill="#FEF7F4" text-anchor="middle" font-weight="700">2</text>
+          <!-- 3 weak wing -->
+          <circle cx="100" cy="120" r="11" fill="#1A1410"/><text x="100" y="124" font-size="11" fill="#FEF7F4" text-anchor="middle" font-weight="700">3</text>
+          <!-- 1 attacks middle -->
+          <path d="M 220 120 Q 190 100 160 90" fill="none" stroke="#C15224" stroke-width="2.5"/>
+          <polygon points="160,90 168,88 162,98" fill="#C15224"/>
+          <!-- kick to 3 (pass dashed) -->
+          <path d="M 160 90 L 110 120" fill="none" stroke="#C15224" stroke-width="2" stroke-dasharray="6,3"/>
+          <polygon points="110,120 118,114 116,122" fill="#C15224"/>
+          <!-- 2 lifts to corner -->
+          <path d="M 280 180 Q 260 130 240 90" fill="none" stroke="#C15224" stroke-width="2.5"/>
+        </svg>
+        <div class="body">
+          <h3><span class="key">P-03</span>Drive-Kick-Swing</h3>
+          <p>1 attacks the middle gap, two help defenders collapse. Kick to 3 on weak wing — swing-or-shoot decision. 2 lifts behind the action.</p>
+          <div class="read"><strong>Read:</strong> closeout high → 3 attacks the bounce; closeout short → 3 swings to 2 for the corner three.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<a id="standards"></a>
+<section class="surface-dark">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">08 · Coaching Standards</div>
+      <h2>The red flags &amp; the load gates.</h2>
+      <p class="lede">If you see any of these, the practice is broken. Stop, redesign, restart. The load-management gates are non-negotiable for youth athletes.</p>
     </div>
 
-    <h3 class="display" style="font-size:24px;margin-bottom:14px;color:var(--red);">Week –1 · Urgency</h3>
-    <div class="calendar" style="margin-bottom:28px;">
-      <div class="cell head">Day</div>
-      <div class="cell head">Mon</div>
-      <div class="cell head">Wed</div>
-      <div class="cell head">Fri</div>
-      <div class="cell head">Sat</div>
-      <div class="cell day-label">Format</div>
-      <div class="cell"><span class="format-tag">Story</span><div class="copy">"Last 48 hours" countdown</div></div>
-      <div class="cell"><span class="format-tag">Carousel</span><div class="copy">Bracket reveal + schedule</div></div>
-      <div class="cell"><span class="format-tag">Reel</span><div class="copy">30s hype edit — game-day energy</div></div>
-      <div class="cell"><span class="format-tag">Story</span><div class="copy">"See you tomorrow" — reminders</div></div>
+    <div class="flags">
+      <div class="flag">Any drill with <strong>zero decision-making</strong> — add a defender or a rule.</div>
+      <div class="flag">Coaches talking <strong>more than athletes are moving</strong> — flip the ratio.</div>
+      <div class="flag">Zero fun for <strong>under-12</strong> — redesign the drill as a game.</div>
+      <div class="flag">Same drill <strong>two weeks in a row</strong> — change one constraint.</div>
+      <div class="flag">Athletes not improving — check if practice <strong>represents the game</strong>.</div>
     </div>
 
-    <h3 class="display" style="font-size:28px;margin:48px 0 16px;color:var(--red);">Game-Day Live Plan</h3>
-    <div class="grid grid-2">
+    <div class="quote">"If they're limping, they're sitting. Never play through pain in youth sport."</div>
+
+    <div class="grid three" style="margin-top: 32px;">
       <div class="card">
-        <span class="tag">During the day</span>
-        <h3>Live posting cadence</h3>
-        <ul style="list-style:none;font-size:14px;">
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ Pre-event "doors open" story + B-roll</li>
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ <strong>Hourly</strong> hero reel from prior hour</li>
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ Story posts of big plays per court</li>
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ Lunch break: livestream 3-pt contest</li>
-          <li style="padding:6px 0;">→ Every final → IG Live game-winner</li>
-        </ul>
+        <h4>Load Mgmt · 8U–10U</h4>
+        <p>Max 45 min total. 75% skill, 25% conditioning.</p>
       </div>
-      <div class="card gold">
-        <span class="tag">Post-event drumbeat</span>
-        <h3>The drip</h3>
-        <ul style="list-style:none;font-size:14px;">
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ <strong>T+2 hrs:</strong> Champion graphics</li>
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ <strong>T+24 hrs:</strong> Sponsor thank-yous + photo teaser</li>
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ <strong>T+72 hrs:</strong> Recap reel (60–90s)</li>
-          <li style="padding:6px 0;border-bottom:1px dashed var(--line);">→ <strong>T+5 days:</strong> Player highlights reel</li>
-          <li style="padding:6px 0;">→ <strong>T+7 days:</strong> "Next stop" + open registration</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== PRICING ===== -->
-<section class="block">
-  <div class="container">
-    <span class="section-num">08 / PRICING</span>
-    <h2 class="section-title display">Entry Tiers</h2>
-    <p class="section-lede">Reward early commitment. Punish procrastination. Lock loyal teams with an annual pass that pays for itself.</p>
-
-    <div class="grid grid-4">
-      <div class="tier">
-        <div class="tier-name">Early Bird</div>
-        <div class="tier-price">$60</div>
-        <div class="tier-price-sub">/ team · monthly</div>
-        <ul>
-          <li>T–45 to T–21</li>
-          <li>$100 for Majors</li>
-          <li>Guaranteed roster spot</li>
-        </ul>
-      </div>
-      <div class="tier">
-        <div class="tier-name">Standard</div>
-        <div class="tier-price">$75</div>
-        <div class="tier-price-sub">/ team · monthly</div>
-        <ul>
-          <li>T–21 to T–7</li>
-          <li>$125 for Majors</li>
-          <li>Full event access</li>
-        </ul>
-      </div>
-      <div class="tier">
-        <div class="tier-name">Late</div>
-        <div class="tier-price">$90</div>
-        <div class="tier-price-sub">/ team · monthly</div>
-        <ul>
-          <li>T–7 to T–2</li>
-          <li>$150 for Majors</li>
-          <li>If spots remain</li>
-        </ul>
-      </div>
-      <div class="tier featured">
-        <div class="tier-name">Annual Pass</div>
-        <div class="tier-price">$600</div>
-        <div class="tier-price-sub">12 events · save $300</div>
-        <ul>
-          <li>All Monthly Showdowns</li>
-          <li>Priority Major access</li>
-          <li>Loyalty merch unlock</li>
-          <li>Refer-a-team credits</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== SPONSORS ===== -->
-<section class="block" id="sponsors">
-  <div class="container">
-    <span class="section-num">09 / SPONSORS</span>
-    <h2 class="section-title display">Sponsor Stack</h2>
-    <p class="section-lede">Five tiers. Each one cleanly upgrades from the last. Stack 5–8 partners per event and you've fully funded operations before a single team registers.</p>
-
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Tier</th><th>Price</th><th>Includes</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Title Sponsor</strong> <span class="pill gold">⭐</span></td><td>$5,000 / event</td><td>Naming rights ("Showdown presented by X"), center-court logo decal, MVP trophy presentation, banner above scorers' table, post-event email feature</td></tr>
-          <tr><td><strong>Court Sponsor</strong></td><td>$1,500 / event</td><td>Single court named after sponsor, sideline banner, mid-event PA mention, logo on schedule</td></tr>
-          <tr><td><strong>Division Sponsor</strong></td><td>$750 / event</td><td>Age division named after sponsor, bracket board banner, social shoutout</td></tr>
-          <tr><td><strong>Activation Partner</strong></td><td>$500 / event</td><td>Branded skills challenge OR halftime contest OR product sampling area</td></tr>
-          <tr><td><strong>Friend of 3Di</strong></td><td>$250 / event</td><td>Logo on website + on-site program signage</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h3 class="display" style="font-size:28px;margin:40px 0 16px;color:var(--red);">Activation Menu</h3>
-    <div class="grid grid-3">
-      <div class="card"><h3>3-Point Contest</h3><p style="font-size:14px;color:var(--muted);">Sponsored halftime moment. PA-driven. Free product to finalists.</p></div>
-      <div class="card"><h3>Play of the Day</h3><p style="font-size:14px;color:var(--muted);">Sponsor-branded reel. Top play of the day wins a prize.</p></div>
-      <div class="card"><h3>Hydration Zone</h3><p style="font-size:14px;color:var(--muted);">Free Gatorade/water area. Tabletop branding. High footfall.</p></div>
-      <div class="card"><h3>Photo Booth</h3><p style="font-size:14px;color:var(--muted);">Custom backdrop. Sponsor logo in every photo shared.</p></div>
-      <div class="card"><h3>MVP Jersey</h3><p style="font-size:14px;color:var(--muted);">Sponsor-branded MVP jersey worn during awards.</p></div>
-      <div class="card"><h3>Skills Challenge</h3><p style="font-size:14px;color:var(--muted);">Dribble obstacle / shooting drill. Lead-gen for sponsor.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== RUN OF SHOW ===== -->
-<section class="block" id="runofshow">
-  <div class="container">
-    <span class="section-num">10 / GAME DAY</span>
-    <h2 class="section-title display">Run-of-Show</h2>
-    <p class="section-lede">Sample: 32 teams, 8am–4pm, 4 courts. Print this on foam core and post at the TD table.</p>
-
-    <div class="ros">
-      <div class="row head"><div>Time</div><div>Activity</div><div>Owner</div></div>
-      <div class="row"><div>06:00</div><div>Setup crew arrives — courts, signage, scorers' tables</div><div>Ops Lead</div></div>
-      <div class="row"><div>07:00</div><div>Officials + scorers arrive · briefing</div><div>TD</div></div>
-      <div class="row"><div>07:15</div><div>Check-in opens · music starts</div><div>Check-In</div></div>
-      <div class="row"><div>07:45</div><div>Coaches meeting · rules refresher</div><div>TD</div></div>
-      <div class="row"><div>08:00</div><div>Pool play begins · Round 1 (all courts)</div><div>Court Marshals</div></div>
-      <div class="row"><div>08:00–11:30</div><div>Pool play continues · Rounds 2 & 3</div><div>All</div></div>
-      <div class="row"><div>11:30–12:00</div><div>Lunch · 3-pt contest (sponsor activation)</div><div>MC + DJ</div></div>
-      <div class="row"><div>12:00–14:30</div><div>Bracket play · Round of 16 + Quarterfinals</div><div>Court Marshals</div></div>
-      <div class="row"><div>14:30–15:15</div><div>Semifinals (all divisions)</div><div>TD</div></div>
-      <div class="row"><div>15:15–15:45</div><div>Finals (one division at a time on show court)</div><div>TD + MC</div></div>
-      <div class="row"><div>15:45–16:00</div><div>Awards · trophies · MVPs · sponsor moment</div><div>TD + Sponsor</div></div>
-      <div class="row"><div>16:00–17:00</div><div>Teardown · content review · debrief</div><div>Ops</div></div>
-    </div>
-
-    <div style="margin-top:32px;background:var(--card);border-left:4px solid var(--gold);padding:24px;border-radius:6px;">
-      <strong style="font-family:'Anton',sans-serif;letter-spacing:0.05em;text-transform:uppercase;font-size:18px;">Critical reminders</strong>
-      <ul style="margin-top:12px;list-style:none;font-size:14px;">
-        <li style="padding:6px 0;">→ Print run-of-show on foam core, post at TD table</li>
-        <li style="padding:6px 0;">→ Walkie-talkies for TD ↔ Marshals (ch 1 = ops, ch 2 = medical)</li>
-        <li style="padding:6px 0;">→ Buffer 10 min per round for overrun</li>
-        <li style="padding:6px 0;">→ One bracket board per court, updated live</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ===== BUDGET ===== -->
-<section class="block" id="budget">
-  <div class="container">
-    <span class="section-num">11 / BUDGET</span>
-    <h2 class="section-title display">Monthly P&amp;L</h2>
-    <p class="section-lede">A 32-team Monthly Showdown. Conservative Year 1 sponsor stack on the right side; aspirational full stack noted below.</p>
-
-    <div class="budget">
-      <div class="budget-card revenue">
-        <h4 style="color:var(--green);">Revenue</h4>
-        <div class="budget-line"><span>Entry fees (32 × $75 avg)</span><strong>$2,400</strong></div>
-        <div class="budget-line"><span>Title sponsor</span><strong>$5,000</strong></div>
-        <div class="budget-line"><span>Court sponsors (3 × $1,500)</span><strong>$4,500</strong></div>
-        <div class="budget-line"><span>Division sponsors (2 × $750)</span><strong>$1,500</strong></div>
-        <div class="budget-line"><span>Activation partners (2 × $500)</span><strong>$1,000</strong></div>
-        <div class="budget-line"><span>Merch sales</span><strong>$500</strong></div>
-        <div class="budget-line total"><span>Total Revenue</span><strong style="color:var(--green);">$14,900</strong></div>
-      </div>
-      <div class="budget-card expense">
-        <h4 style="color:var(--red);">Expenses</h4>
-        <div class="budget-line"><span>Venue rental</span><strong>$1,200</strong></div>
-        <div class="budget-line"><span>Officials (4 × 8 hrs × $35)</span><strong>$1,120</strong></div>
-        <div class="budget-line"><span>Scorers (4 × $75) + TD stipend</span><strong>$600</strong></div>
-        <div class="budget-line"><span>Insurance</span><strong>$300</strong></div>
-        <div class="budget-line"><span>Awards (trophies + MVPs)</span><strong>$400</strong></div>
-        <div class="budget-line"><span>Photo + video</span><strong>$1,000</strong></div>
-        <div class="budget-line"><span>Printing (banners, brackets)</span><strong>$300</strong></div>
-        <div class="budget-line"><span>Equipment rental</span><strong>$400</strong></div>
-        <div class="budget-line"><span>Staff food + first aid</span><strong>$350</strong></div>
-        <div class="budget-line"><span>Merch production</span><strong>$400</strong></div>
-        <div class="budget-line"><span>Paid social ads</span><strong>$400</strong></div>
-        <div class="budget-line"><span>Contingency (10%)</span><strong>$500</strong></div>
-        <div class="budget-line total"><span>Total Expenses</span><strong style="color:var(--red);">$6,970</strong></div>
-      </div>
-      <div class="net">
-        <div class="label">Net margin (full sponsor stack)</div>
-        <div class="amount">$7,930</div>
-      </div>
-    </div>
-
-    <div style="margin-top:24px;background:var(--card);border:1px dashed var(--line);padding:20px;border-radius:6px;font-size:14px;color:var(--muted);">
-      <strong style="color:var(--white);">Realistic Year 1:</strong> Expect $4–6K sponsor revenue + $2.4K entries = ~$8K top-line. Net margin lands closer to <strong style="color:var(--gold);">$1,500–3,000</strong> per monthly event while the brand is being built. Quarterly Majors should target <strong style="color:var(--gold);">$10K net</strong>.
-    </div>
-  </div>
-</section>
-
-<!-- ===== KPIs ===== -->
-<section class="block" id="kpis">
-  <div class="container">
-    <span class="section-num">12 / KPIs</span>
-    <h2 class="section-title display">How We Win</h2>
-    <p class="section-lede">Score the program like you score a game. Every event ends with a one-page scorecard.</p>
-
-    <div class="twocol">
       <div class="card">
-        <h3 style="color:var(--red);">Per-Event Scorecard</h3>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>Teams registered</span><span class="v">32</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:100%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>Spectator headcount</span><span class="v">400</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:80%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>Net margin</span><span class="v">$3K+</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:60%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>Social impressions</span><span class="v">50K</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:75%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>Email signups (new)</span><span class="v">200</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:50%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>Player NPS</span><span class="v">50+</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:90%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>Sponsor renewal intent</span><span class="v">80%</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:80%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
+        <h4>Load Mgmt · 11–13</h4>
+        <p>Max 75 min. Rest periods every 20 minutes.</p>
       </div>
-
-      <div class="card gold">
-        <h3 style="color:var(--gold);">Year-1 North Stars</h3>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>Events executed</span><span class="v">10</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:83%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>Unique teams</span><span class="v">200+</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:67%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>Repeat team rate</span><span class="v">40%</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:40%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>IG followers gained</span><span class="v">+10K</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:70%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>Sponsor revenue</span><span class="v">$35K</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:55%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
-        <div class="kpi-row">
-          <div>
-            <div class="kpi-label"><span>Net program margin</span><span class="v">$30K</span></div>
-            <div class="kpi-bar"><div class="kpi-fill" style="width:60%;"></div></div>
-          </div>
-          <span style="font-size:12px;color:var(--muted);">target</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== RISK ===== -->
-<section class="block">
-  <div class="container">
-    <span class="section-num">13 / RISK</span>
-    <h2 class="section-title display">Contingencies</h2>
-    <p class="section-lede">Plan for the day everything goes wrong. The TD owns these — print and post at the TD table.</p>
-
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Risk</th><th>Mitigation</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Rain (outdoor)</strong></td><td>Indoor backup venue contracted with 48-hr cancellation</td></tr>
-          <tr><td><strong>Injury</strong></td><td>First aid kit + AED on site. EMT for Majors+.</td></tr>
-          <tr><td><strong>Officiating dispute</strong></td><td>Rules posted at every court. TD has final call, in writing.</td></tr>
-          <tr><td><strong>Tech failure</strong></td><td>Paper scoresheets + foam-core bracket boards always present.</td></tr>
-          <tr><td><strong>Low registration</strong></td><td>Free entry for first 4 teams · AAU program partnerships.</td></tr>
-          <tr><td><strong>Sponsor cancellation</strong></td><td>30% non-refundable deposit policy in every contract.</td></tr>
-          <tr><td><strong>Volunteer no-show</strong></td><td>20% over-recruit + day-of standby list.</td></tr>
-          <tr><td><strong>Power outage</strong></td><td>Battery-powered speakers + paper brackets.</td></tr>
-          <tr><td><strong>Negative social moment</strong></td><td>Pre-approved response template. TD-only posting authority.</td></tr>
-          <tr><td><strong>Player conduct</strong></td><td>Posted code of conduct. T-up + ejection rules clear.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- ===== FIRST EVENT CHECKLIST ===== -->
-<section class="block">
-  <div class="container">
-    <span class="section-num">14 / FIRST EVENT</span>
-    <h2 class="section-title display">Your Pilot</h2>
-    <p class="section-lede">Run the first event small — 16 teams, 2 courts, friends + family AAU programs. Prove the playbook. Then scale.</p>
-
-    <div class="twocol">
       <div class="card">
-        <h3>Pilot event spec</h3>
-        <ul class="checklist">
-          <li>16 teams across 2 divisions</li>
-          <li>2 courts · 1 venue · 5-hour window</li>
-          <li>$50/team (intentionally low to fill)</li>
-          <li>1 title sponsor only (friendly partner)</li>
-          <li>2 refs · 2 scorers · 1 photographer</li>
-          <li>Free spectator entry</li>
-        </ul>
+        <h4>Load Mgmt · 14–16</h4>
+        <p>90–120 min sessions. 48-hour minimum between intense sessions.</p>
       </div>
-      <div class="card red">
-        <h3>What you're testing</h3>
-        <ul class="checklist">
-          <li>Registration flow + waiver collection</li>
-          <li>Pool-to-bracket transition under time</li>
-          <li>Social capture cadence + same-day delivery</li>
-          <li>Volunteer ratio + comms (walkies vs Slack)</li>
-          <li>Merch booth conversion</li>
-          <li>Post-event survey response rate</li>
-        </ul>
+      <div class="card">
+        <h4>Plyo Age Gate</h4>
+        <p>No jump training for 8U without landing mechanics mastery. 10U: low-level. 12+: depth drops. Full plyo at 14+.</p>
       </div>
+      <div class="card">
+        <h4>Red Flag · Knee Pain</h4>
+        <p>Knee pain outside normal muscle soreness = immediate rest. No exceptions.</p>
+      </div>
+      <div class="card">
+        <h4>Count What Matters</h4>
+        <p>Count repetitions of <em>decisions</em>, not repetitions of a drill. That's the whole game.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">09 · Source Authors</div>
+      <h2>Who we build on.</h2>
+      <p class="lede">Every drill in the curriculum has a line of descent. Know whose shoulders you're standing on — and watch their videos when you can.</p>
+    </div>
+    <div class="grid four">
+      <div class="card"><h4>Lee Taft</h4><p>Multi-directional speed, agility, footwork, plyos. The backbone of Sections 1 &amp; 4.</p></div>
+      <div class="card"><h4>Phil Handy</h4><p>Footwork curriculum, jump-stop progressions, the canonical 6-finish circuit.</p></div>
+      <div class="card"><h4>Drew Hanlen</h4><p>Pure Sweat. Hesi, combo moves, pull-ups, catch-and-shoot, 1v1 Limit Series.</p></div>
+      <div class="card"><h4>Micah Lancaster</h4><p>I'm Possible. All stationary/two-ball/reaction handle work.</p></div>
+      <div class="card"><h4>Chris Oliver</h4><p>Basketball Immersion. Most of our SSG library + the CLA methodology backbone.</p></div>
+      <div class="card"><h4>Brian McCormick</h4><p>Nonlinear pedagogy, mirror agility, no-dribble passing games.</p></div>
+      <div class="card"><h4>Rick Torbett</h4><p>Read &amp; React principles. Shell Read Rotation, layered cut/reversal rules.</p></div>
+      <div class="card"><h4>Rob Gray</h4><p>Perception-action. Side-Shoulder BDT shooting application.</p></div>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="container">
-    <div class="display">RUN<br/>IT<br/>BACK.</div>
-    <p>3Di Showdown · Program Playbook v1.0 · Authored for 3Di Athletics</p>
-    <p style="margin-top:8px;">Revise after every 3 events.</p>
+    <div class="brand">
+      <img src="assets/3di-logo-accent.svg" alt="3Di Athletics" />
+    </div>
+    <div class="meta">
+      <div>3Di Athletics · 3v3 Academy · Frisco, TX</div>
+      <div>Source: 3Di Athletics 3v3 Academy Curriculum v2.0 (March 2026)</div>
+      <div>Playbook v1.1 · For internal coach use</div>
+    </div>
   </div>
 </footer>
 
